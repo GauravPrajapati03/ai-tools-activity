@@ -2,6 +2,8 @@
 
 2. Tools Considered
 
+
+
 3. Environment Setup
 The activity is organized in a single root folder named AI-TOOLS-ACTIVITY that contains one subfolder per AI tool and a shared docs folder for documentation. Each tool folder (01-copilot, 02-codeium, 03-cursor, 04-windsurf, 05-chatgpt, 06-claude) will hold a separate implementation of the same Recipe Manager app using that specific AI assistant. The docs folder stores the research paper, the research process document, and any supporting notes so that all experiments and reasoning are centralized and easy to audit.
 
@@ -34,6 +36,35 @@ Quality rating (1–10): 6
 Notes on AI help: “Copilot handled large refactor via one detailed prompt, generating consistent data model and wiring for localStorage and filters. Needed manual guidance on optional features and UI polish.”
 
 
+4.2 Google Gemini
+
+“Goal: Implement all core Recipe Manager features in the 02-gemini folder using Google Gemini as the primary assistant.”
+
+
+Start time (17:45pm)
+End time (18:00pm)
+
+Tool: Google Gemini
+Total minutes: 20 minutes
+Features completed: CRUD (add/edit/delete), load/save to localStorage under recipes, seeded own recipe + 4 sample recipes, search by title, difficulty filter (All/Easy/Medium/Hard), responsive layout.
+
+Missing / partial: Layout positioning could be optimized (add/edit form at bottom, detail view on right side); visual polish is basic but functional.
+Bugs on final run: None observed in console.
+Quality rating (1–10): 6
+UI quality (1–10): 6
+
+Notes on AI help: Generated a fully functional app from scratch in one attempt with no refactoring required. Demonstrated superior code organization and complete feature implementation on first try compared to Copilot's two-iteration process. Web-based interface makes iteration easy; output quality higher despite no interactive refinement loop.
+
+
+    In the Gemini run, I used a single comprehensive prompt in Google Gemini web interface to build the Recipe Manager app from scratch without any existing code as reference. The prompt included a detailed problem statement, core feature requirements, data structure expectations, and code quality guidelines. Gemini generated complete HTML, CSS, and JavaScript files in one response, which I copied directly into the 02-gemini folder. On first load in the browser, there were no JavaScript console errors, and all core functionalities worked immediately: the app seeded my own recipe (Pasta Carbonara) plus four additional sample recipes into localStorage, rendered recipe cards with working search and difficulty filtering, and supported full CRUD operations through an Add/Edit form. Unlike the Copilot run which required two iterations to achieve this level of completeness, Gemini succeeded in a single attempt, suggesting stronger understanding of the complete specification in one pass.
+
+
 5. Observations & Metrics
 
 6. Final Decision Logic
+
+Copilot:
+
+
+Gemini: 
+    An interesting finding was that Gemini, a web-based conversational AI, outperformed Copilot, an IDE-integrated AI pair programmer, in first-attempt functionality for this complete-specification problem. This suggests that the delivery mechanism (web chat vs. IDE integration) and the context window available for prompt understanding may significantly influence effectiveness for complex feature requests.

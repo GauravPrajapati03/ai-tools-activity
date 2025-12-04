@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recipe Manager</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="app-header">
+    <h1>Recipe Manager</h1>
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search recipes by title..."/>
+      <select id="difficultyFilter" aria-label="Filter by difficulty">
+        <option value="All">All</option>
+        <option value="Easy">Easy</option>
+        <option value="Medium">Medium</option>
+        <option value="Hard">Hard</option>
+      </select>
+      <button id="addRecipeBtn" class="primary">Add Recipe</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid-section">
+      <h2 class="sr-only">Recipes</h2>
+      <div id="recipeGrid" class="recipe-grid" aria-live="polite"></div>
+      <p id="emptyState" class="empty-state" hidden>No recipes found. Try clearing filters or add a new recipe.</p>
+    </section>
+
+    <aside class="detail-section" id="detailSection" aria-live="polite">
+      <h2>Recipe Details</h2>
+      <div id="recipeDetail" class="recipe-detail">
+        <p class="muted">Select a recipe to view full details.</p>
+      </div>
+    </aside>
+  </main>
+
+  <section class="form-section" id="formSection">
+    <h2 id="formTitle">Add Recipe</h2>
+    <form id="recipeForm" novalidate>
+      <div class="form-row">
+        <label for="title">Title</label>
+        <input type="text" id="title" required maxlength="100" placeholder="e.g., Pasta Carbonara"/>
+      </div>
+
+      <div class="form-row">
+        <label for="description">Description</label>
+        <input type="text" id="description" required maxlength="150" placeholder="Short description"/>
+      </div>
+
+      <div class="form-row">
+        <label for="ingredients">Ingredients</label>
+        <textarea id="ingredients" required rows="4" placeholder="List ingredients, separated by commas or lines"></textarea>
+      </div>
+
+      <div class="form-row">
+        <label for="steps">Steps / Instructions</label>
+        <textarea id="steps" required rows="5" placeholder="Describe the steps to make the recipe"></textarea>
+      </div>
+
+      <div class="form-row">
+        <label for="prepTime">Prep Time</label>
+        <input type="text" id="prepTime" required maxlength="50" placeholder="e.g., 20 mins"/>
+      </div>
+
+      <div class="form-row">
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty" required>
+          <option value="">Select...</option>
+          <option value="Easy">Easy</option>
+          <option value="Medium">Medium</option>
+          <option value="Hard">Hard</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="imageUrl">Image URL (optional)</label>
+        <input type="url" id="imageUrl" placeholder="https://example.com/your-image.jpg"/>
+      </div>
+
+      <p id="formError" class="error-text" hidden></p>
+
+      <div class="form-actions">
+        <button type="submit" class="primary" id="submitBtn">Save Recipe</button>
+        <button type="button" id="cancelBtn" class="secondary">Cancel</button>
+      </div>
+    </form>
+  </section>
+
+  <footer class="app-footer">
+    <p class="muted">All data is stored locally in your browser.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
