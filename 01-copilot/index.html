@@ -1,0 +1,75 @@
+<!-- Recipe Manager - Refactored single-page app -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recipe Manager</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-left">
+            <h1>Recipe Manager</h1>
+        </div>
+        <div class="header-right">
+            <input id="search-input" type="search" placeholder="Search recipes by title" />
+            <select id="difficulty-filter" aria-label="Filter by difficulty">
+                <option value="all">All</option>
+                <option value="Easy">Easy</option>
+                <option value="Medium">Medium</option>
+                <option value="Hard">Hard</option>
+            </select>
+            <button id="btn-add" class="primary">Add Recipe</button>
+        </div>
+    </header>
+
+    <main class="app-main">
+        <section class="list-column">
+            <h2 class="sr-only">Recipes</h2>
+            <div id="recipe-grid" class="recipe-grid" aria-live="polite">
+                <!-- recipe cards injected here -->
+            </div>
+        </section>
+
+        <aside class="side-column">
+            <div id="recipe-detail" class="recipe-detail">
+                <p class="placeholder">Select a recipe to view details.</p>
+            </div>
+
+            <div id="form-panel" class="form-panel hidden">
+                <h3 id="form-title">Add Recipe</h3>
+                <div id="form-errors" class="form-errors" aria-live="assertive"></div>
+                <form id="recipe-form">
+                    <input type="hidden" name="id" />
+                    <label>Title <input name="title" required /></label>
+                    <label>Description <input name="description" required /></label>
+                    <label>Ingredients <textarea name="ingredients" rows="4" required></textarea></label>
+                    <label>Steps / Instructions <textarea name="steps" rows="5" required></textarea></label>
+                    <label>Prep time <input name="prepTime" required /></label>
+                    <label>Difficulty
+                        <select name="difficulty" required>
+                            <option value="">-- select --</option>
+                            <option>Easy</option>
+                            <option>Medium</option>
+                            <option>Hard</option>
+                        </select>
+                    </label>
+                    <label>Image URL (optional) <input name="imageUrl" /></label>
+
+                    <div class="form-actions">
+                        <button type="submit" class="primary">Save</button>
+                        <button type="button" id="btn-cancel">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="app-footer">
+        <p>All data stored locally in your browser (localStorage).</p>
+    </footer>
+
+</body>
+</html>

@@ -1,7 +1,27 @@
 Problem Set Definition
 
+Build a Recipe Manager Web App using the candidate’s own recipe as the first data record. All
+persistence must use browser localStorage only.
+
+Requirements:
+1. Home list with grid cards, search by title, difficulty filter (All/Easy/Medium/Hard).
+2. Recipe Detail view with edit/delete.
+3. Add/Edit form with required fields and basic client-side validation.
+4. LocalStorage under a recipes key, with your own recipe as the first record.
+5. Fully working create/read/update/delete.
+6. Basic responsive layout (works on mobile and desktop).
+7. 3–5 extra sample recipes.
+
+
 Candidate AI Tools
 
-Experiment Results (empty for now)
+Experiment Results
 
-Comparison & Recommendation (empty for now)
+Copilot :-
+    Using GitHub Copilot inside VS Code, the Recipe Manager was implemented over two iterations. The first pass generated a working list with seeded recipes and edit/delete actions but missed key requirements such as the add recipe form, search, and difficulty filter. After supplying a single, very detailed prompt in Copilot Chat, the tool refactored the HTML, CSS, and JavaScript into a fully functional single‑page app that loads recipes from localStorage, supports complete CRUD operations, and correctly combines title search with difficulty filtering. The UI remains relatively plain and the optional image field is only partially integrated (image URLs are not rendered on the cards), but the functional coverage meets the core specification with no runtime errors.
+
+
+Comparison & Recommendation
+
+Copilot:
+    Copilot performed best when given a precise, structured prompt describing the full problem, and it was able to refactor an initially incomplete solution into a functionally complete app. This shows that Copilot is strong as an AI “pair programmer” for medium‑sized refactors, but less opinionated about UX quality and more dependent on the developer for optional features such as image handling and visual polish.

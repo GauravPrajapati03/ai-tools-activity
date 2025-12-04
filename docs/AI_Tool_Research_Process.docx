@@ -7,6 +7,33 @@ The activity is organized in a single root folder named AI-TOOLS-ACTIVITY that c
 
 4. Testing Procedure
 
+4.1 Copilot Run
+
+“Goal: Implement all core Recipe Manager features in the 01-copilot folder using GitHub Copilot suggestions and chat as the primary assistant.”
+
+First Attempt:
+Start time (16:00pm)
+End time (16:40pm)
+
+Second Attempt:
+Start time (16:40pm)
+End time (16:45pm)
+
+In the second Copilot attempt, I used a single, detailed prompt in Copilot Chat to refactor all three files in the 01-copilot folder. Copilot rewrote the HTML structure, CSS layout, and JavaScript logic to align with the complete Recipe Manager specification, including localStorage setup, CRUD operations, search, and difficulty filtering. After these changes there were no JavaScript errors on load, and the app became fully usable from the browser.
+
+The resulting app satisfies the core functional requirements: it seeds my own recipe plus multiple sample recipes into localStorage under a consistent recipes key, renders recipe cards on the home view, supports adding, editing, and deleting recipes through a form, and correctly filters by search text and difficulty level. The layout is responsive enough to work on desktop and mobile, but the visual design remains basic, and the optional image field does not yet show images in the cards because image URLs are not persisted or rendered from localStorage. Overall, Copilot produced a functionally complete solution with minimal manual fixes, but it did not optimize the UI or optional image handling.
+
+
+Tool: GitHub Copilot
+Total minutes: 45 minutes
+Features completed: CRUD, search, difficulty filter, seeded recipes, responsive layout.
+Missing / partial: Optional image URL not wired to localStorage/cards; styling only basic.
+Bugs on final run: None observed in console.
+Quality rating (1–10): 6
+
+Notes on AI help: “Copilot handled large refactor via one detailed prompt, generating consistent data model and wiring for localStorage and filters. Needed manual guidance on optional features and UI polish.”
+
+
 5. Observations & Metrics
 
 6. Final Decision Logic
