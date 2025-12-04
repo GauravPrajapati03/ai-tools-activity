@@ -1,0 +1,12 @@
+1. Problem Set Definition
+
+2. Tools Considered
+
+3. Environment Setup
+The activity is organized in a single root folder named AI-TOOLS-ACTIVITY that contains one subfolder per AI tool and a shared docs folder for documentation. Each tool folder (01-copilot, 02-codeium, 03-cursor, 04-windsurf, 05-chatgpt, 06-claude) will hold a separate implementation of the same Recipe Manager app using that specific AI assistant. The docs folder stores the research paper, the research process document, and any supporting notes so that all experiments and reasoning are centralized and easy to audit.
+
+4. Testing Procedure
+
+5. Observations & Metrics
+
+6. Final Decision Logic
