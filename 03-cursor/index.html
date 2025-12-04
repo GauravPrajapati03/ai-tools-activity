@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header class="app-header">
+        <h1>Recipe Manager</h1>
+        <div class="controls">
+          <div class="control-group">
+            <label for="searchInput">Search</label>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search recipes by title..."
+            />
+          </div>
+          <div class="control-group">
+            <label for="difficultyFilter">Difficulty</label>
+            <select id="difficultyFilter">
+              <option value="All">All</option>
+              <option value="Easy">Easy</option>
+              <option value="Medium">Medium</option>
+              <option value="Hard">Hard</option>
+            </select>
+          </div>
+          <button id="addRecipeBtn" class="primary-btn">Add Recipe</button>
+        </div>
+      </header>
+
+      <main class="app-main">
+        <section class="recipes-section">
+          <h2 class="section-title">Recipes</h2>
+          <div id="recipesGrid" class="recipes-grid">
+            <!-- Recipe cards injected here -->
+          </div>
+        </section>
+
+        <section class="detail-form-section">
+          <div class="detail-card">
+            <h2 class="section-title">Recipe Details</h2>
+            <div id="recipeDetail" class="recipe-detail empty-state">
+              <p>Select a recipe to see details.</p>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h2 class="section-title" id="formTitle">Add Recipe</h2>
+            <form id="recipeForm" novalidate>
+              <input type="hidden" id="recipeId" />
+
+              <div id="formError" class="form-error" aria-live="polite"></div>
+
+              <div class="form-group">
+                <label for="title">Title<span class="required">*</span></label>
+                <input type="text" id="title" required />
+              </div>
+
+              <div class="form-group">
+                <label for="description"
+                  >Description<span class="required">*</span></label
+                >
+                <textarea id="description" rows="2" required></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="ingredients"
+                  >Ingredients<span class="required">*</span></label
+                >
+                <textarea
+                  id="ingredients"
+                  rows="3"
+                  placeholder="Separate items with commas"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="steps">Steps<span class="required">*</span></label>
+                <textarea
+                  id="steps"
+                  rows="4"
+                  placeholder="Separate steps with periods or line breaks"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="prepTime"
+                    >Prep Time<span class="required">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="prepTime"
+                    placeholder="e.g. 20 mins"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="difficulty"
+                    >Difficulty<span class="required">*</span></label
+                  >
+                  <select id="difficulty" required>
+                    <option value="">Select...</option>
+                    <option value="Easy">Easy</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Hard">Hard</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="imageUrl">Image URL (optional)</label>
+                <input
+                  type="url"
+                  id="imageUrl"
+                  placeholder="https://example.com/recipe.jpg"
+                />
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="primary-btn">Save Recipe</button>
+                <button type="button" id="cancelEditBtn" class="secondary-btn">
+                  Cancel
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

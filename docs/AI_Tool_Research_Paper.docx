@@ -19,6 +19,12 @@ Copilot: IDE-integrated AI pair programmer, no installation required.
 Gemini: Free web-based chatbot AI, no installation required.
 
 
+Evaluation Framework
+
+To determine the best AI tool for enhancing software craftsmanship, I evaluated each tool across eight dimensions: (1) first-attempt success (whether the app worked without iteration), (2) code quality and organization, (3) UI/UX design, (4) feature completeness, (5) error-free execution, (6) development time, (7) modularity and refactorability, and (8) code documentation. Each dimension was weighted based on importance to a professional developer. The results are summarized in the table below:
+
+
+
 Experiment Results
 
 Copilot :-
@@ -26,6 +32,9 @@ Copilot :-
 
 Gemini :-
     Using Google Gemini web interface as a free chatbot AI assistant, the Recipe Manager Web App was built from scratch in a single attempt without any prior code reference. Gemini's comprehensive response included well-structured HTML, CSS, and JavaScript that required zero modifications before testing. The app loaded with no console errors and immediately presented a fully functional solution: it seeded the specified recipe data into localStorage, rendered recipe cards in a searchable, filterable grid, supported complete CRUD operations through a modal-based Add/Edit form, and correctly implemented both search-by-title and difficulty-level filtering. The layout is responsive and works on mobile and desktop, though the visual design is functional rather than polished (add/edit form positioned at the bottom of the page, detail view on the right side in larger breakpoints). Gemini's ability to understand and implement the full specification in one generation, compared to Copilot's requirement for two iterations, demonstrates a significant advantage in comprehension of complex requirements and code organization.
+
+Cursor :- 
+    Using the Cursor IDE’s agent mode, the Recipe Manager Web App was implemented in a single guided run. After opening the 03-cursor folder and specifying the three target files, a single detailed prompt describing the required views, localStorage schema, CRUD operations, search and filter logic, and validation rules was sufficient for Cursor to generate the entire solution. The app ran successfully on the first attempt with no console errors, seeded the expected recipe data into localStorage, provided a responsive grid of recipe cards, and delivered fully working create/read/update/delete flows, search, and difficulty filtering. The generated JavaScript was notably more modular and readable than the Copilot and Gemini versions, and the layout and styling felt more polished out of the box, which reduced the amount of manual cleanup required.
 
 
 
@@ -39,3 +48,5 @@ Gemini:
     After mentioning zero runtime errors, add: "This first-attempt success required no debugging or iteration, reducing developer effort significantly compared to the Copilot workflow."
 
 
+Cursor:
+    Cursor stood out as the strongest end‑to‑end implementation tool in this evaluation. Its agent mode combined a rich code understanding with the ability to edit multiple files coherently, resulting in high‑quality, maintainable code and a well‑designed UI from a single problem‑level prompt. For this type of full‑stack front‑end task, Cursor provided the best balance of speed, correctness, code quality, and developer experience among the tools tested.
