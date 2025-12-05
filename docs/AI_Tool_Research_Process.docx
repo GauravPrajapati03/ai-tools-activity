@@ -1,6 +1,26 @@
 1. Problem Set Definition
 
+Build a Recipe Manager Web App using the candidate’s own recipe as the first data record. All
+persistence must use browser localStorage only.
+
+Requirements:
+1. Home list with grid cards, search by title, difficulty filter (All/Easy/Medium/Hard).
+2. Recipe Detail view with edit/delete.
+3. Add/Edit form with required fields and basic client-side validation.
+4. LocalStorage under a recipes key, with your own recipe as the first record.
+5. Fully working create/read/update/delete.
+6. Basic responsive layout (works on mobile and desktop).
+7. 3–5 extra sample recipes.
+
+
 2. Tools Considered
+
+Copilot: IDE-integrated AI pair programmer, no installation required.
+Gemini: Free web-based chatbot AI, no installation required.
+Cursor: IDE-integrated AI pair programmer, no installation required.
+Windsurf: Free web-based chatbot AI, no installation required.
+ChatGPT: OpenAI’s chatbot AI, no installation required.
+Claude: OpenAI’s chatbot AI, no installation required.
 
 
 
@@ -13,19 +33,18 @@ The activity is organized in a single root folder named AI-TOOLS-ACTIVITY that c
 
 “Goal: Implement all core Recipe Manager features in the 01-copilot folder using GitHub Copilot suggestions and chat as the primary assistant.”
 
-In the second Copilot attempt, I used a single, detailed prompt in Copilot Chat to refactor all three files in the 01-copilot folder. Copilot rewrote the HTML structure, CSS layout, and JavaScript logic to align with the complete Recipe Manager specification, including localStorage setup, CRUD operations, search, and difficulty filtering. After these changes there were no JavaScript errors on load, and the app became fully usable from the browser.
-
-The resulting app satisfies the core functional requirements: it seeds my own recipe plus multiple sample recipes into localStorage under a consistent recipes key, renders recipe cards on the home view, supports adding, editing, and deleting recipes through a form, and correctly filters by search text and difficulty level. The layout is responsive enough to work on desktop and mobile, but the visual design remains basic, and the optional image field does not yet show images in the cards because image URLs are not persisted or rendered from localStorage. Overall, Copilot produced a functionally complete solution with minimal manual fixes, but it did not optimize the UI or optional image handling.
-
-
 Tool: GitHub Copilot
 Total minutes: 20 minutes
 Features completed: CRUD, search, difficulty filter, seeded recipes, responsive layout.
 Missing / partial: Optional image URL not wired to localStorage/cards; styling only basic.
 Bugs on final run: None observed in console.
-Quality rating (1–10): 6
-
+Code Quality (1–10): 6
+UI quality (1–10): 5
 Notes on AI help: “Copilot handled large refactor via one detailed prompt, generating consistent data model and wiring for localStorage and filters. Needed manual guidance on optional features and UI polish.”
+
+    In the second Copilot attempt, I used a single, detailed prompt in Copilot Chat to refactor all three files in the 01-copilot folder. Copilot rewrote the HTML structure, CSS layout, and JavaScript logic to align with the complete Recipe Manager specification, including localStorage setup, CRUD operations, search, and difficulty filtering. After these changes there were no JavaScript errors on load, and the app became fully usable from the browser.
+
+    The resulting app satisfies the core functional requirements: it seeds my own recipe plus multiple sample recipes into localStorage under a consistent recipes key, renders recipe cards on the home view, supports adding, editing, and deleting recipes through a form, and correctly filters by search text and difficulty level. The layout is responsive enough to work on desktop and mobile, but the visual design remains basic, and the optional image field does not yet show images in the cards because image URLs are not persisted or rendered from localStorage. Overall, Copilot produced a functionally complete solution with minimal manual fixes, but it did not optimize the UI or optional image handling.
 
 
 4.2 Google Gemini
@@ -39,7 +58,7 @@ Features completed: CRUD (add/edit/delete), load/save to localStorage under reci
 
 Missing / partial: Layout positioning could be optimized (add/edit form at bottom, detail view on right side); visual polish is basic but functional.
 Bugs on final run: None observed in console.
-Quality rating (1–10): 6
+Code Quality (1–10): 6
 UI quality (1–10): 6
 
 Notes on AI help: Generated a fully functional app from scratch in one attempt with no refactoring required. Demonstrated superior code organization and complete feature implementation on first try compared to Copilot's two-iteration process. Web-based interface makes iteration easy; output quality higher despite no interactive refinement loop.
@@ -58,7 +77,7 @@ Total minutes: 10
 Features completed: All core features (CRUD, localStorage under recipes, seeded own recipe + samples, search, difficulty filter, responsive layout) plus a more refined layout.
 Missing / partial: None in the core scope; optional visual polish and advanced styling could still be improved manually.
 Bugs on final run: None observed in console.
-Quality rating (1–10): 9
+Code Quality (1–10): 9
 UI quality (1–10): 9
 Notes on AI help: Cursor’s agent mode handled the entire implementation from a single high‑level prompt and direct file editing, producing readable, modular code and a strong default UI without additional iterations.
 
@@ -75,14 +94,30 @@ Total minutes: 15
 Features completed: Basic static HTML structure (header, placeholder content) and some CSS styling for layout and colors. No working localStorage integration, no dynamic recipe list, and no functional Add/Edit/Delete operations.
 Missing / partial: Core JavaScript logic for the Recipe Manager was largely missing. There was no recipe data model, no seeding of my own recipe and samples into localStorage, no CRUD handlers, and no implemented search or difficulty filter behavior, so the app never became interactive.
 Bugs on final run: No JavaScript runtime errors because almost no dynamic logic was present; the page behaved as a static template.
-Quality rating (1–10): 3
-UI quality (1–10): 4
+Code Quality (1–10): 3
+UI quality (1–10): 3
 Notes on AI help: Windsurf’s plugin was able to scaffold a simple HTML/CSS shell but, even after 2–3 prompt attempts, it did not generate the full JavaScript needed for a working localStorage-backed SPA. Compared to Copilot, Gemini, and Cursor, Windsurf contributed the least toward an end‑to‑end implementation within the 10–15 minute timebox, making it unsuitable for this particular problem.
 
     For the Windsurf run, I used the Windsurf plugin in VS Code and pointed it at the 04-windsurf folder with empty index.html, style.css, and app.js files. I reused the same detailed Recipe Manager prompt as for Cursor and Gemini, asking Windsurf to implement the full app with localStorage, CRUD, search, filters, validation, and responsive layout. Across multiple attempts (2–3 runs) over roughly 10–15 minutes, Windsurf generated only a basic HTML structure and some simple CSS styling. The JavaScript file remained largely incomplete: it did not contain the full data model, localStorage setup, CRUD handlers, or search/filter logic required by the specification, so the app never reached a functional state.
 
     As a result, the Windsurf implementation did not meet the core problem-set requirements. The page rendered a static layout with some styled elements, but there was no working recipe list bound to localStorage, no functioning Add/Edit form, and no dynamic search or difficulty filtering. Even when I clarified the prompt and requested complete JavaScript code, the responses stayed at the level of partial scaffolding rather than a full, runnable solution. This contrasted strongly with both Gemini and Cursor, which produced fully working apps from a single prompt, and with Copilot, which was at least able to reach a functional state after a second, more detailed iteration.
     
+
+
+4.5 ChatGPT
+
+Tool: ChatGPT
+Total minutes: 8 min
+Features completed: All core features (CRUD, localStorage under recipes, seeded recipes, search by title, difficulty filter) with a working theme and no runtime errors.
+Missing / partial: Responsive behavior and layout optimization; UI does not adapt well to smaller screens and the sections feel crowded on mobile.
+Bugs on final run: None observed in console.
+Code Quality (1–10): 8
+UI quality (1–10): 8
+Notes on AI help: ChatGPT generated a complete, clean solution from a single prompt without follow-up corrections. It was especially strong in code readability and inline documentation, but weaker than Cursor and Gemini in layout and responsiveness.
+
+    For the ChatGPT run, I used the same detailed Recipe Manager prompt in the ChatGPT web interface and asked it to generate complete index.html, style.css, and app.js files. I copied the code into the 05-chatgpt folder and tested it in the browser. The app worked correctly on the first attempt: recipes were seeded into localStorage, the recipe list rendered as cards, and I could add, edit, delete, search, and filter recipes by difficulty without any console errors. ChatGPT clearly followed the specification and produced a fully functional implementation in a single pass.
+
+    The code quality from ChatGPT was very good. The JavaScript file was neatly structured into small functions with clear names, and it included helpful comments explaining the main parts of the logic, which made the code easy to read and maintain. The HTML was also organized, and the CSS applied a consistent color theme that looked better than the plain Copilot output. However, the layout was not very responsive: the page looked fine on a desktop screen, but the layout did not adapt well to a phone-size viewport and felt cramped on mobile. The structure of the layout could also be improved to better separate the list, detail view, and form areas.
 
 5. Observations & Metrics
 
