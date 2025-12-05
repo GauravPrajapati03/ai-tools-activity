@@ -135,6 +135,20 @@ Notes on AI help: Claude generated a complete, polished, and responsive solution
 
     Claude's code was notably readable and well-structured. The JavaScript functions were clearly named and organized logically, making the codebase easy to follow and modify. The CSS was also comprehensive and thoughtful, resulting in a responsive layout that adapted smoothly to both desktop and mobile screens. The design looked polished and modern with a consistent color scheme and good visual spacing. The modal for viewing recipe details was styled well and provided a nice user experience. Overall, Claude produced one of the strongest implementations in terms of code clarity, responsiveness, and visual design, though it required a small manual step to separate the combined file into three parts.
 
+4.7 Replit AI
+
+Tool: Replit
+Total minutes: ~20
+Features completed: All core features (CRUD, localStorage under recipes, seeded recipes, search by title, difficulty filter, responsive layout attempted) with good code organization and documentation.
+Missing / partial: Mobile responsiveness; recipe details remain positioned on the right side on small screens, requiring scrolling rather than adapting layout.
+Bugs on final run: None observed in console.
+Quality rating (1–10): 8
+UI quality (1–10): 7
+Notes on AI help: Replit's integrated AI environment made development quick and straightforward, producing working code on the first attempt. Code quality was good and modular. The layout looks good on desktop but needs better mobile responsiveness and layout reorganization for small screens. Replit's browser-based IDE is convenient for rapid prototyping and testing.
+
+    For the Replit run, I used Replit's web-based IDE and AI assistance to implement the Recipe Manager app. I pasted the same detailed prompt used for other tools into Replit's environment and used the built-in AI suggestions to generate the code. Replit provided all three components: HTML, CSS, and JavaScript in its editor. The app was tested directly in Replit's built-in preview and worked correctly on the first attempt with no console errors. All core features functioned as expected: recipes seeded into localStorage, the recipe list displayed and filtered correctly, CRUD operations worked smoothly, and search and difficulty filtering both performed as intended. The implementation was complete and functional without requiring any manual fixes.
+
+    Replit produced well-structured code with good organization and reasonable documentation. The JavaScript was clean and modular, and the CSS styling created a visually appealing layout with good color choices and spacing. On larger desktop screens, the layout was well-designed with the recipe list on the left and a detailed view panel on the right side, providing good visual organization. However, the app's responsiveness to smaller mobile screens was limited. On phone-sized viewports, the recipe details panel remained positioned on the right side below the list, requiring users to scroll down to see the full details. While the app remained fully functional on mobile, the layout did not adapt as smoothly as some other implementations, and the user experience on small screens could be improved with better responsive design and layout reorganization for mobile viewports.
 
 5. Observations & Metrics
 

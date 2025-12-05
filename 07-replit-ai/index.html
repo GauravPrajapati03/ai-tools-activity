@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Recipe Manager</h1>
+    </header>
+
+    <main>
+        <section class="controls">
+            <input type="text" id="search-input" placeholder="Search recipes by title...">
+            <select id="difficulty-filter">
+                <option value="All">All Difficulties</option>
+                <option value="Easy">Easy</option>
+                <option value="Medium">Medium</option>
+                <option value="Hard">Hard</option>
+            </select>
+            <button id="add-recipe-btn">Add Recipe</button>
+        </section>
+
+        <div class="content-wrapper">
+            <section id="recipe-grid" class="recipe-grid"></section>
+
+            <section id="recipe-detail" class="recipe-detail hidden">
+                <button id="close-detail-btn" class="close-btn">&times;</button>
+                <div id="detail-content"></div>
+            </section>
+        </div>
+
+        <section id="recipe-form-section" class="recipe-form-section hidden">
+            <h2 id="form-title">Add New Recipe</h2>
+            <form id="recipe-form">
+                <div id="form-error" class="form-error hidden"></div>
+                
+                <div class="form-group">
+                    <label for="title">Title *</label>
+                    <input type="text" id="title" name="title">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description *</label>
+                    <input type="text" id="description" name="description">
+                </div>
+
+                <div class="form-group">
+                    <label for="ingredients">Ingredients *</label>
+                    <textarea id="ingredients" name="ingredients" rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="steps">Steps / Instructions *</label>
+                    <textarea id="steps" name="steps" rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="prepTime">Prep Time *</label>
+                    <input type="text" id="prepTime" name="prepTime">
+                </div>
+
+                <div class="form-group">
+                    <label for="difficulty">Difficulty *</label>
+                    <select id="difficulty" name="difficulty">
+                        <option value="">Select Difficulty</option>
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="imageUrl">Image URL (optional)</label>
+                    <input type="text" id="imageUrl" name="imageUrl">
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="submit-btn">Save Recipe</button>
+                    <button type="button" id="cancel-btn">Cancel</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

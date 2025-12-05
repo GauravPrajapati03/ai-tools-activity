@@ -136,6 +136,12 @@ ChatGPT :-
 Claude :-
     Using Claude as a web-based AI assistant, the Recipe Manager app was generated from scratch using the same detailed prompt as the other tools. Claude produced a complete, working implementation in a single response. The code was delivered as a single combined file, which I separated into index.html, style.css, and app.js. The app ran without console errors and delivered all core features: localStorage-based persistence with seeded data, a responsive recipe card grid, full create/read/update/delete operations, and combined search and difficulty filtering. Claude also correctly interpreted and implemented an advanced specification: displaying recipe details in a modal window, which was rendered cleanly and intuitively. The JavaScript was remarkably readable with clear function names and logical organization, and the CSS provided a polished, responsive design that worked well on both desktop and mobile viewports. Overall, Claude ranked among the strongest implementations alongside Cursor in terms of code quality, completeness, and UI polish.
 
+Replit Ai :-
+    Using Replit's web-based IDE with integrated AI assistance, the Recipe Manager app was built and tested directly in the browser environment. The implementation was complete on the first attempt, with all core features working correctly: localStorage-backed data persistence, recipe list rendering with search and difficulty filtering, and full CRUD functionality. The generated code was well-structured and modular, with clear separation of concerns and reasonable documentation. The CSS styling was clean and created an appealing visual design with good spacing and color coordination.
+
+    However, like some earlier implementations, Replit's layout prioritized a side-by-side design that did not adapt well to mobile screens. On desktop, the recipe list appeared on the left with the detail panel on the right, which was effective, but on smaller viewports the detail panel remained in that position, causing users to scroll vertically to access recipe information. While this did not break functionality, it compromised the mobile user experience compared to implementations that used modal windows or better responsive layout strategies.
+
+
 
 Comparison & Recommendation
 
@@ -159,3 +165,5 @@ ChatGPT:
 Claude:
     Claude delivered one of the highest-quality implementations, with excellent code readability, full feature completeness, responsive design, and the ability to interpret and implement advanced UI specifications like modal windows. It also completed the solution faster than most other tools.
 
+Replit AI:
+    Replit provided a convenient, browser-based development environment with strong code generation capabilities and a good balance of functionality and code quality. However, its mobile responsiveness was limited by layout constraints that were not as well-adapted to small screens as the best performers (Cursor and Claude).
