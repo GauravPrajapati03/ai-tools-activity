@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍳 Recipe Manager</h1>
+            <div class="controls">
+                <input type="text" id="searchInput" class="search-box" placeholder="Search recipes...">
+                <select id="difficultyFilter" class="filter-select">
+                    <option value="all">All Difficulties</option>
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+                <button id="addRecipeBtn" class="btn-add">+ Add Recipe</button>
+            </div>
+        </header>
+
+        <div id="recipeGrid" class="recipe-grid"></div>
+    </div>
+
+    <!-- Form Modal -->
+    <div id="formModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="closeFormModal">&times;</span>
+            <div class="modal-header">
+                <h2 class="modal-title" id="formTitle">Add Recipe</h2>
+            </div>
+            <form id="recipeForm">
+                <div class="form-group">
+                    <label for="title">Recipe Title *</label>
+                    <input type="text" id="title" required>
+                    <div class="error-message" id="titleError">Title is required</div>
+                </div>
+                <div class="form-group">
+                    <label for="description">Description *</label>
+                    <textarea id="description" required></textarea>
+                    <div class="error-message" id="descriptionError">Description is required</div>
+                </div>
+                <div class="form-group">
+                    <label for="ingredients">Ingredients *</label>
+                    <textarea id="ingredients" placeholder="Enter each ingredient on a new line" required></textarea>
+                    <div class="error-message" id="ingredientsError">Ingredients are required</div>
+                </div>
+                <div class="form-group">
+                    <label for="steps">Instructions *</label>
+                    <textarea id="steps" placeholder="Enter each step on a new line" required></textarea>
+                    <div class="error-message" id="stepsError">Instructions are required</div>
+                </div>
+                <div class="form-group">
+                    <label for="prepTime">Prep Time *</label>
+                    <input type="text" id="prepTime" placeholder="e.g., 30 mins" required>
+                    <div class="error-message" id="prepTimeError">Prep time is required</div>
+                </div>
+                <div class="form-group">
+                    <label for="difficulty">Difficulty *</label>
+                    <select id="difficulty" required>
+                        <option value="">Select difficulty</option>
+                        <option value="easy">Easy</option>
+                        <option value="medium">Medium</option>
+                        <option value="hard">Hard</option>
+                    </select>
+                    <div class="error-message" id="difficultyError">Difficulty is required</div>
+                </div>
+                <div class="form-group">
+                    <label for="imageUrl">Image URL</label>
+                    <input type="url" id="imageUrl" placeholder="https://example.com/image.jpg">
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">Save Recipe</button>
+                    <button type="button" class="btn-cancel" id="cancelForm">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Detail Modal -->
+    <div id="detailModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="closeDetailModal">&times;</span>
+            <div id="detailContent"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
