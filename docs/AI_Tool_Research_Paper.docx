@@ -36,6 +36,8 @@ Gemini :-
 Cursor :- 
     Using the Cursor IDE’s agent mode, the Recipe Manager Web App was implemented in a single guided run. After opening the 03-cursor folder and specifying the three target files, a single detailed prompt describing the required views, localStorage schema, CRUD operations, search and filter logic, and validation rules was sufficient for Cursor to generate the entire solution. The app ran successfully on the first attempt with no console errors, seeded the expected recipe data into localStorage, provided a responsive grid of recipe cards, and delivered fully working create/read/update/delete flows, search, and difficulty filtering. The generated JavaScript was notably more modular and readable than the Copilot and Gemini versions, and the layout and styling felt more polished out of the box, which reduced the amount of manual cleanup required.
 
+Windsurf :-
+    The Windsurf plugin was evaluated inside VS Code using the same problem statement and prompt structure as the other tools. After creating the 04-windsurf folder with the three standard files, Windsurf was asked several times to implement the full Recipe Manager with localStorage, CRUD operations, search and filter logic, and validation. In practice, Windsurf produced only a basic HTML skeleton and a small amount of CSS; the generated JavaScript was incomplete and did not contain the full recipe data model or event handlers. The resulting page rendered a simple static layout, but there was no working recipe list, no functioning Add/Edit form, and no dynamic search or filtering. Even after clarifying prompts, the tool did not converge on a complete, runnable solution within the 10–15 minute timebox, placing it clearly behind Gemini and Cursor on this task.
 
 
 Comparison & Recommendation
@@ -50,3 +52,8 @@ Gemini:
 
 Cursor:
     Cursor stood out as the strongest end‑to‑end implementation tool in this evaluation. Its agent mode combined a rich code understanding with the ability to edit multiple files coherently, resulting in high‑quality, maintainable code and a well‑designed UI from a single problem‑level prompt. For this type of full‑stack front‑end task, Cursor provided the best balance of speed, correctness, code quality, and developer experience among the tools tested.
+
+Windsurf:
+    Windsurf’s plugin struggled with this end-to-end implementation scenario. While it could scaffold basic markup and styling, it did not reliably generate the full JavaScript needed for a functioning localStorage-backed SPA, even with a detailed prompt and multiple attempts. For this type of structured, multi-file front-end problem, Cursor and Gemini provided much more dependable results.
+
+
